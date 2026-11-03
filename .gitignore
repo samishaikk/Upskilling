@@ -211,3 +211,10 @@ __marimo__/
 *.docx
 *.keras
 PROJECTS/Retinopathy/aptos2019-blindness-detection
+
+.venv/
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+.env
